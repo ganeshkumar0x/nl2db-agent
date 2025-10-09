@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+requests
+langchain
+motor
+python-dotenv
+httpx
+pymongo
+certifi

@@ -1,0 +1,20 @@
+[
+  {
+    "input": "Add a sick leave for Alice from 2025-10-10 to 2025-10-12 for fever",
+    "output": {
+      "action": "insert",
+      "table": "employees",
+      "columns": ["employee_name", "start_date", "end_date", "reason"],
+      "values": ["Alice", "2025-10-10", "2025-10-12", "fever"]
+    }
+  },
+  {
+    "input": "Show all leave records",
+    "output": {
+      "action": "select",
+      "table": "employees",
+      "columns": [],
+      "values": []
+    }
+  }
+]
